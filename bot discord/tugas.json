@@ -1,0 +1,27 @@
+{
+    "TI-A": {
+        "matkul": [
+            "ALPRO ELITE"
+        ],
+        "tugas": [
+            {
+                "matkul": "ALPRO ELITE",
+                "nama": "MODUL SUPERSEMAR",
+                "deadline": "2025-09-28",
+                "channel_id": 1409155532039655555
+            }
+        ]
+    },
+    "TI-B": {
+        "matkul": [],
+        "tugas": []
+    },
+    "TI-C": {
+        "matkul": [],
+        "tugas": []
+    },
+    "TI-D": {
+        "matkul": [],
+        "tugas": []
+    }
+}
